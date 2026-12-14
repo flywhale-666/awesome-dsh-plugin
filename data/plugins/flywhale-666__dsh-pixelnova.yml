@@ -1,0 +1,7 @@
+url: https://github.com/flywhale-666/dsh-pixelnova
+name: flywhale-666/dsh-pixelnova
+category: ui
+tarball: https://github.com/flywhale-666/dsh-pixelnova/releases/download/v1.1.2/dsh-pixelnova-1.1.2.tgz
+description:
+  en: PixelNova lets you crop, annotate and pixelate draft images directly in the chat composer before sending them.
+  zh: PixelNova 像素星爆可在对话输入框中裁剪图片、绘制箭头、添加文字和马赛克，并替换草稿附件。
